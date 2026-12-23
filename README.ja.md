@@ -57,6 +57,7 @@ Afterlove の運営者が管理しています。掲載されている他のブ�
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | 画像、デザイン、動画制作に使う Adobe の生成 AI。 | [公式情報](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | AI 画像制作。 | [公式情報](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | コマース向けメディア API。商品写真かプロンプトを渡すと、商品ページ向けの商品カットと5秒の商品動画を返し、呼び出しごとに費用の見積りを先に示します。 | [公式情報](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

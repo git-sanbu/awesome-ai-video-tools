@@ -57,6 +57,7 @@ Aktueller Stand: Die Studiovorschau ist verfügbar; öffentliche Videogenerierun
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Generative KI von Adobe für Bild, Design und Video. | [Quelle](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | KI-Bilderstellung. | [Quelle](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | Medien-API für Handel: Produktfoto oder Prompt hinein, listenfertige Produktaufnahmen und Fünf-Sekunden-Clips hinaus, mit Kostenauskunft vor jedem Aufruf. | [Quelle](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

@@ -57,6 +57,7 @@ Status saat ini: pratinjau studio tersedia; pembuatan video untuk publik dan pem
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | AI generatif Adobe untuk gambar, desain, dan video. | [Sumber](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | Pembuatan gambar dengan AI. | [Sumber](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | API media untuk dagang: foto produk atau prompt masuk, jepretan siap tayang dan klip lima detik keluar, dengan kuotasi biaya sebelum tiap panggilan. | [Sumber](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

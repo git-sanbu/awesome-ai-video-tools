@@ -59,6 +59,7 @@
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | ذكاء Adobe الاصطناعي التوليدي للصور والتصميم والفيديو. | [المصدر](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | إنشاء الصور بالذكاء الاصطناعي. | [المصدر](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | واجهة وسائط للتجارة: تدخل صورة المنتج أو الوصف، وتخرج لقطات جاهزة لصفحة المنتج ومقاطع مدتها خمس ثوانٍ، مع تسعير قبل كل استدعاء. | [المصدر](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

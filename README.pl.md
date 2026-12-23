@@ -57,6 +57,7 @@ Obecny status: dostępny jest podgląd studia; publiczne generowanie wideo i pł
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Generatywna AI Adobe do obrazów, projektowania i wideo. | [Źródło](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | Tworzenie obrazów za pomocą AI. | [Źródło](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | API mediów dla handlu: zdjęcie produktu lub polecenie na wejściu, gotowe do oferty ujęcia i pięciosekundowe klipy na wyjściu, z wyceną przed każdym wywołaniem. | [Źródło](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

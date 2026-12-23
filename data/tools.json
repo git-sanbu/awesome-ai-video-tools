@@ -516,6 +516,44 @@
         "result": "retrieved"
       },
       "relationship": "independent_external_listing"
+    },
+    {
+      "id": "martllm",
+      "name": "MartLLM",
+      "url": "https://martllm.com/",
+      "category": "image-design",
+      "sources": [
+        "https://martllm.com/"
+      ],
+      "last_reviewed": "2026-12-23",
+      "source_check": {
+        "status": 200,
+        "method": "HTTPS source retrieval",
+        "result": "retrieved"
+      },
+      "relationship": "independent_external_listing",
+      "description": {
+        "en": "Commerce media API: a product photo or prompt in, listing-ready product shots and five-second product clips out, with a cost quote before each call.",
+        "zh-CN": "电商影像 API：输入商品照片或提示词，输出可直接用于商品页的产品图和五秒短视频，每次调用前先给出费用报价。",
+        "zh-TW": "電商影像 API：輸入商品照片或提示詞，輸出可直接用於商品頁的產品圖與五秒短影片，每次呼叫前先提供費用報價。",
+        "ja": "コマース向けメディア API。商品写真かプロンプトを渡すと、商品ページ向けの商品カットと5秒の商品動画を返し、呼び出しごとに費用の見積りを先に示します。",
+        "ko": "커머스용 미디어 API. 제품 사진이나 프롬프트를 넣으면 상품 페이지에 쓸 수 있는 제품 컷과 5초 제품 영상이 나오며, 호출마다 먼저 비용 견적을 줍니다.",
+        "es": "API de medios para comercio: una foto de producto o un texto entran y salen tomas listas para la ficha y clips de producto de cinco segundos, con presupuesto previo en cada llamada.",
+        "pt-BR": "API de mídia para comércio: uma foto de produto ou prompt entra e saem fotos prontas para a página e clipes de cinco segundos, com orçamento antes de cada chamada.",
+        "fr": "API de visuels pour le commerce : une photo produit ou un prompt entre, des prises prêtes pour la fiche et des clips de cinq secondes sortent, avec un devis avant chaque appel.",
+        "de": "Medien-API für Handel: Produktfoto oder Prompt hinein, listenfertige Produktaufnahmen und Fünf-Sekunden-Clips hinaus, mit Kostenauskunft vor jedem Aufruf.",
+        "it": "API di media per il commercio: una foto prodotto o un prompt entra, escono scatti pronti per la scheda e clip di cinque secondi, con preventivo prima di ogni chiamata.",
+        "ru": "API медиа для торговли: на вход фото товара или промпт, на выходе кадры для карточки и пятисекундные ролики, с расчётом стоимости перед каждым вызовом.",
+        "ar": "واجهة وسائط للتجارة: تدخل صورة المنتج أو الوصف، وتخرج لقطات جاهزة لصفحة المنتج ومقاطع مدتها خمس ثوانٍ، مع تسعير قبل كل استدعاء.",
+        "hi": "कॉमर्स मीडिया API: उत्पाद फ़ोटो या प्रॉम्प्ट अंदर, लिस्टिंग के लिए तैयार उत्पाद शॉट और पाँच सेकंड की क्लिप बाहर, हर कॉल से पहले लागत का कोट।",
+        "id": "API media untuk dagang: foto produk atau prompt masuk, jepretan siap tayang dan klip lima detik keluar, dengan kuotasi biaya sebelum tiap panggilan.",
+        "tr": "Ticaret için medya API'si: ürün fotoğrafı ya da istem girer, ilana hazır çekimler ve beş saniyelik klipler çıkar; her çağrıdan önce maliyet teklifi verilir.",
+        "vi": "API media cho thương mại: ảnh sản phẩm hoặc câu lệnh vào, ảnh sẵn sàng đăng bán và clip năm giây ra, kèm báo giá trước mỗi lần gọi.",
+        "th": "API สื่อสำหรับงานขาย: ใส่ภาพสินค้าหรือพรอมป์ต ได้ภาพพร้อมลงประกาศและคลิปห้าวินาที พร้อมใบเสนอราคาก่อนทุกครั้งที่เรียกใช้",
+        "pl": "API mediów dla handlu: zdjęcie produktu lub polecenie na wejściu, gotowe do oferty ujęcia i pięciosekundowe klipy na wyjściu, z wyceną przed każdym wywołaniem.",
+        "nl": "Media-API voor handel: productfoto of prompt erin, listingklare opnames en clips van vijf seconden eruit, met een prijsopgave vóór elke aanroep.",
+        "bn": "কমার্স মিডিয়া API: পণ্যের ছবি বা প্রম্পট ভিতরে, তালিকায় দেওয়ার মতো শট ও পাঁচ সেকেন্ডের ক্লিপ বাইরে, প্রতিটি কলে আগে খরচের কোট।"
+      }
     }
   ],
   "languages": [

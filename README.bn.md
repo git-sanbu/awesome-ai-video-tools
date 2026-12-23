@@ -57,6 +57,7 @@
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | ছবি, ডিজাইন ও ভিডিওর জন্য Adobe-এর জেনারেটিভ এআই। | [উৎস](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | এআই দিয়ে ছবি তৈরি। | [উৎস](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | কমার্স মিডিয়া API: পণ্যের ছবি বা প্রম্পট ভিতরে, তালিকায় দেওয়ার মতো শট ও পাঁচ সেকেন্ডের ক্লিপ বাইরে, প্রতিটি কলে আগে খরচের কোট। | [উৎস](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

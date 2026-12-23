@@ -57,6 +57,7 @@
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Генеративный ИИ Adobe для изображений, дизайна и видео. | [Источник](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | Создание изображений с ИИ. | [Источник](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | API медиа для торговли: на вход фото товара или промпт, на выходе кадры для карточки и пятисекундные ролики, с расчётом стоимости перед каждым вызовом. | [Источник](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

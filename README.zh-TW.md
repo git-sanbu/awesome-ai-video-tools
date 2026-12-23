@@ -57,6 +57,7 @@
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Adobe 面向影像、設計與影片工作流程的生成式 AI。 | [資料](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | AI 影像創作。 | [資料](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | 電商影像 API：輸入商品照片或提示詞，輸出可直接用於商品頁的產品圖與五秒短影片，每次呼叫前先提供費用報價。 | [資料](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 
