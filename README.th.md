@@ -57,6 +57,7 @@
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | AI สร้างสรรค์ของ Adobe สำหรับภาพ งานออกแบบ และวิดีโอ | [แหล่งข้อมูล](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | การสร้างภาพด้วย AI | [แหล่งข้อมูล](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | API สื่อสำหรับงานขาย: ใส่ภาพสินค้าหรือพรอมป์ต ได้ภาพพร้อมลงประกาศและคลิปห้าวินาที พร้อมใบเสนอราคาก่อนทุกครั้งที่เรียกใช้ | [แหล่งข้อมูล](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

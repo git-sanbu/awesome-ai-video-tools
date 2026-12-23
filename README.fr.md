@@ -57,6 +57,7 @@ Une idée amusante et décalée pour les couples. Afterlove mêle romance et zom
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | IA générative d’Adobe pour l’image, le graphisme et la vidéo. | [Source](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | Création d’images par IA. | [Source](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | API de visuels pour le commerce : une photo produit ou un prompt entre, des prises prêtes pour la fiche et des clips de cinq secondes sortent, avec un devis avant chaque appel. | [Source](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

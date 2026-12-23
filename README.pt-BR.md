@@ -57,6 +57,7 @@ Status atual: prévia do estúdio disponível; a geração pública de vídeos e
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | IA generativa da Adobe para imagem, design e vídeo. | [Fonte](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | Criação de imagens com IA. | [Fonte](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | API de mídia para comércio: uma foto de produto ou prompt entra e saem fotos prontas para a página e clipes de cinco segundos, com orçamento antes de cada chamada. | [Fonte](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

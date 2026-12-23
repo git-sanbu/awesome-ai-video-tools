@@ -57,6 +57,7 @@ Trạng thái hiện tại: có thể xem trước studio; tính năng tạo vid
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | AI tạo sinh của Adobe cho hình ảnh, thiết kế và video. | [Nguồn](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | Sáng tạo hình ảnh bằng AI. | [Nguồn](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | API media cho thương mại: ảnh sản phẩm hoặc câu lệnh vào, ảnh sẵn sàng đăng bán và clip năm giây ra, kèm báo giá trước mỗi lần gọi. | [Nguồn](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

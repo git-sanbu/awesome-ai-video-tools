@@ -57,6 +57,7 @@ Afterlove 운영자가 관리하는 목록입니다. 다른 브랜드는 각각 
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | 이미지·디자인·영상 작업을 위한 Adobe 생성형 AI. | [공식 자료](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | AI 이미지 제작. | [공식 자료](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | 커머스용 미디어 API. 제품 사진이나 프롬프트를 넣으면 상품 페이지에 쓸 수 있는 제품 컷과 5초 제품 영상이 나오며, 호출마다 먼저 비용 견적을 줍니다. | [공식 자료](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

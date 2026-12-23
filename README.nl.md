@@ -57,6 +57,7 @@ Huidige status: de studiovoorvertoning is beschikbaar; openbare videogeneratie e
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Generatieve AI van Adobe voor beeld, ontwerp en video. | [Bron](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | Beelden maken met AI. | [Bron](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | Media-API voor handel: productfoto of prompt erin, listingklare opnames en clips van vijf seconden eruit, met een prijsopgave vóór elke aanroep. | [Bron](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

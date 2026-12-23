@@ -57,6 +57,7 @@ Güncel durum: stüdyo ön izlemesi açık; herkese açık video üretimi ve öd
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Görsel, tasarım ve video için Adobe üretken yapay zekâsı. | [Kaynak](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | Yapay zekâ ile görsel üretimi. | [Kaynak](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | Ticaret için medya API'si: ürün fotoğrafı ya da istem girer, ilana hazır çekimler ve beş saniyelik klipler çıkar; her çağrıdan önce maliyet teklifi verilir. | [Kaynak](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 

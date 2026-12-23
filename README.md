@@ -57,6 +57,7 @@ Current status: studio preview is open; public video generation and checkout are
 |---|---|---|
 | [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Adobe generative AI for image, design and video workflows. | [Source](https://www.adobe.com/products/firefly.html) |
 | [Midjourney](https://www.midjourney.com/) | AI image creation. | [Source](https://www.midjourney.com/) |
+| [MartLLM](https://martllm.com/) | Commerce media API: a product photo or prompt in, listing-ready product shots and five-second product clips out, with a cost quote before each call. | [Source](https://martllm.com/) |
 
 <a id="assistants-search"></a>
 
